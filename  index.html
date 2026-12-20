@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#e9f7ed">
+<title>Развивайка — игры и развитие детей</title>
+<meta name="description" content="Развивающие игры для детей от 3 до 10 лет и полезные советы родителям.">
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f7faf6;
+ color:#34443a;
+}
+header{
+ background:#e5f5e8;
+ padding:25px 16px;
+ text-align:center;
+}
+.logo{font-size:34px;font-weight:800;color:#328653}
+header p{margin:8px 0;color:#55725d}
+nav{
+ display:flex;justify-content:center;gap:18px;
+ flex-wrap:wrap;padding:16px;background:white;
+}
+nav a{color:#38794d;text-decoration:none;font-weight:bold}
+.hero{
+ text-align:center;padding:45px 18px;
+ background:linear-gradient(135deg,#e8f7ed,#fff4d9);
+}
+.hero h1{font-size:30px;color:#328653}
+.hero p{font-size:17px;line-height:1.5}
+section{padding:30px 16px;max-width:1000px;margin:auto}
+h2{text-align:center;color:#328653}
+.cards{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+ gap:14px;
+}
+.card{
+ background:white;padding:22px 12px;
+ border-radius:18px;text-align:center;
+ box-shadow:0 3px 12px #0000000c;
+}
+.card .emoji{font-size:42px}
+.card h3{color:#398553}
+.card p{font-size:14px;line-height:1.5}
+.advisor{
+ background:#e9f4ff;border-radius:20px;
+ padding:25px;text-align:center;
+}
+.advisor h2{color:#3476ad}
+.btn{
+ display:inline-block;padding:13px 22px;
+ background:#54a96c;color:white;
+ text-decoration:none;border-radius:25px;
+ font-weight:bold;margin-top:10px;
+}
+.blue{background:#478bc4}
+footer{
+ text-align:center;padding:25px;
+ background:#e5f5e8;color:#55725d;
+ font-size:14px;
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">🌈 Развивайка</div>
+ <p>Растём, играем и познаём мир!</p>
+</header>
+
+<nav>
+ <a href="#games">Игры</a>
+ <a href="#ages">По возрастам</a>
+ <a href="#advisor">ИИ-советник</a>
+ <a href="#parents">Родителям</a>
+</nav>
+
+<div class="hero">
+ <h1>Добро пожаловать в Развивайку!</h1>
+ <p>Интересные игры, полезные задания<br>
+ и помощь родителям каждый день.</p>
+ <a class="btn" href="#ages">Выбрать возраст</a>
+</div>
+
+<section id="ages">
+ <h2>🎈 Выбери возраст ребёнка</h2>
+ <div class="cards">
+  <div class="card">
+   <div class="emoji">🧸</div>
+   <h3>3–5 лет</h3>
+   <p>Цвета, формы, пазлы и первые цифры.</p>
+  </div>
+  <div class="card">
+   <div class="emoji">🎨</div>
+   <h3>5–7 лет</h3>
+   <p>Буквы, счёт, логика и подготовка к школе.</p>
+  </div>
+  <div class="card">
+   <div class="emoji">🚀</div>
+   <h3>7–10 лет</h3>
+   <p>Математика, головоломки и внимание.</p>
+  </div>
+ </div>
+</section>
+
+<section id="games">
+ <h2>🎮 Наши игры</h2>
+ <div class="cards">
+  <div class="card">
+   <div class="emoji">🧩</div>
+   <h3>Пазлы</h3>
+   <p>Собирай картинки по частям.</p>
+  </div>
+  <div class="card">
+   <div class="emoji">🎨</div>
+   <h3>Раскраски</h3>
+   <p>Раскрашивай яркий мир.</p>
+  </div>
+  <div class="card">
+   <div class="emoji">🔢</div>
+   <h3>Счёт</h3>
+   <p>Учимся считать играя.</p>
+  </div>
+  <div class="card">
+   <div class="emoji">🧠</div>
+   <h3>Память</h3>
+   <p>Тренируем внимание и память.</p>
+  </div>
+ </div>
+</section>
+
+<section id="advisor">
+ <div class="advisor">
+  <div style="font-size:55px">🤖</div>
+  <h2>ИИ-советник для родителей</h2>
+  <p>Есть трудности в воспитании?
+  Не знаете, как поступить в сложной ситуации?
+  Наш ИИ-советник поможет разобраться
+  в возможных причинах и найти решение.</p>
+  <a class="btn blue" href="mailto:advisor@example.com">
+   Скоро здесь появится советник
+  </a>
+  <p><small>Советы ИИ не заменяют помощь детского психолога или врача.</small></p>
+ </div>
+</section>
+
+<section id="parents">
+ <h2>❤️ Для родителей</h2>
+ <div class="cards">
+  <div class="card">
+   <div class="emoji">📚</div>
+   <h3>Полезные материалы</h3>
+   <p>Задания и развивающие занятия.</p>
+  </div>
+  <div class="card">
+   <div class="emoji">👨‍👩‍👧</div>
+   <h3>Воспитание</h3>
+   <p>Идеи для общения и развития ребёнка.</p>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <p>🌈 Развивайка</p>
+ <p>Играй, учись и развивайся!</p>
+ <p>© 2026 Развивайка</p>
+</footer>
+
+</body>
+</html>
