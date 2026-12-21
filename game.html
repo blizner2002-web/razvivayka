@@ -247,6 +247,7 @@ function makeQuestion() {
 }
 
 
+
 function checkAnswer(value, button) {
     if (answered) return;
 
@@ -265,6 +266,25 @@ function checkAnswer(value, button) {
                 btn.classList.add("correct");
             }
         });
+
+        document.getElementById("message").textContent =
+            "🎉 Правильно! Молодец!";
+
+        document.getElementById("next").disabled = true;
+
+        setTimeout(() => {
+            nextQuestion();
+        }, 800);
+
+    } else {
+        button.classList.add("wrong");
+        button.disabled = true;
+
+        document.getElementById("message").textContent =
+            "😊 Попробуй ещё раз! Ты справишься!";
+    }
+}
+
 
         document.getElementById("message").textContent =
             "🎉 Правильно! Молодец!";
