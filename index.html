@@ -4,238 +4,190 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#e9f8ed">
-<title>Развивайка — мир детских открытий</title>
-<meta name="description" content="Развивающие игры, обучение и полезные советы родителям детей от 3 до 10 лет.">
+<title>Развивайка — мир детства</title>
 
 <style>
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
- margin:0;
- font-family:Arial,sans-serif;
- background:#fffdf8;
- color:#35443b;
- overflow-x:hidden;
-}
-a{color:inherit;text-decoration:none}
-button{font-family:inherit;cursor:pointer}
-
-/* Шапка */
-header{
- background:#e9f8ec;
- text-align:center;
- padding:25px 15px 20px;
-}
-.logo{
- font-size:42px;
- font-weight:900;
- color:#32945a;
- letter-spacing:-1px;
-}
-.tagline{
- color:#64836b;
- font-size:16px;
- margin-top:8px;
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
-/* Радуга */
-.rainbow{
- height:35px;
- width:100%;
- background:linear-gradient(90deg,
- #ff5555 0%,#ff9b43 16%,
- #ffe35c 32%,#65d878 48%,
- #48c8e8 65%,#6886e8 82%,
- #bb72df 100%);
+body {
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    background: #fffaf0;
+    color: #41415a;
 }
 
-/* Меню */
-nav{
- background:white;
- padding:17px 12px;
- display:flex;
- justify-content:center;
- flex-wrap:wrap;
- gap:12px 25px;
- box-shadow:0 3px 12px #00000008;
- position:sticky;
- top:0;
- z-index:10;
-}
-nav a{
- font-size:14px;
- font-weight:bold;
- color:#438254;
-}
-nav a:hover{color:#e78c43}
-
-/* Главный экран */
-.hero{
- text-align:center;
- padding:42px 15px 25px;
- background:linear-gradient(180deg,#f0faed,#fff8e9);
-}
-.hero h1{
- font-size:34px;
- color:#328b51;
- margin:10px 0;
-}
-.hero p{
- font-size:18px;
- line-height:1.6;
- color:#66766a;
-}
-.hero-animals{
- display:flex;
- justify-content:center;
- align-items:center;
- gap:22px;
- flex-wrap:wrap;
- margin:25px auto;
-}
-.hero-animals span{
- font-size:65px;
- animation:float 3s ease-in-out infinite;
-}
-.hero-animals span:nth-child(even){
- animation-delay:1s;
-}
-@keyframes float{
- 0%,100%{transform:translateY(0)}
- 50%{transform:translateY(-9px)}
+header {
+    background: linear-gradient(135deg, #ffcf70, #ff9ec4, #a9d8ff);
+    padding: 25px 6%;
+    text-align: center;
 }
 
-/* Кнопки */
-.btn{
- display:inline-block;
- padding:14px 25px;
- border-radius:30px;
- background:#50a96b;
- color:white;
- font-size:16px;
- font-weight:bold;
- border:none;
- box-shadow:0 4px 10px #00000012;
-}
-.btn:hover{background:#368b51}
-.btn-blue{background:#438fc4}
-.btn-blue:hover{background:#3077a9}
-
-/* Секции */
-section{
- max-width:1100px;
- margin:auto;
- padding:42px 18px;
-}
-.section-title{
- text-align:center;
- color:#348b52;
- font-size:28px;
- margin:0 0 12px;
-}
-.section-subtitle{
- text-align:center;
- color:#78857b;
- line-height:1.5;
- margin-bottom:28px;
+.logo {
+    font-size: 42px;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 2px 3px 4px #a77b83;
 }
 
-/* Карточки */
-.cards{
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
- gap:18px;
-}
-.card{
- background:white;
- border-radius:22px;
- padding:24px 17px;
- text-align:center;
- box-shadow:0 5px 20px #0000000b;
- border:1px solid #f0f0e9;
- transition:transform .2s,box-shadow .2s;
-}
-.card:hover{
- transform:translateY(-5px);
- box-shadow:0 9px 24px #00000013;
-}
-.emoji{
- font-size:55px;
- margin-bottom:10px;
-}
-.card h3{
- color:#408653;
- font-size:20px;
- margin:10px 0;
-}
-.card p{
- font-size:14px;
- line-height:1.6;
- color:#778078;
+header p {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #614c64;
 }
 
-/* Возраст */
-.ages .card:nth-child(1){background:#fff3e7}
-.ages .card:nth-child(2){background:#eff8ff}
-.ages .card:nth-child(3){background:#f4efff}
-
-/* Зверюшки */
-.animal-band{
- margin:5px auto;
- padding:22px 10px;
- background:#fff5e6;
- display:flex;
- justify-content:center;
- gap:25px;
- flex-wrap:wrap;
-}
-.animal-band span{font-size:45px}
-
-/* Советник */
-.advisor{
- background:linear-gradient(135deg,#e9f4ff,#f1eaff);
- border-radius:27px;
- padding:35px 20px;
- text-align:center;
-}
-.advisor .robot{font-size:75px}
-.advisor h2{color:#397db1;font-size:27px}
-.advisor p{
- max-width:650px;
- margin:15px auto 22px;
- line-height:1.7;
- color:#5f7180;
+nav {
+    background: white;
+    padding: 16px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    box-shadow: 0 3px 12px #ddd;
 }
 
-/* Материалы */
-.parents .card{background:#fff9e9}
-
-/* Подвал */
-footer{
- text-align:center;
- background:#e8f6e9;
- padding:35px 15px;
- color:#62806a;
- line-height:1.7;
-}
-footer strong{
- font-size:25px;
- color:#348b52;
+nav a {
+    text-decoration: none;
+    color: #65527c;
+    font-weight: bold;
 }
 
-/* Телефоны */
-@media(max-width:600px){
- .logo{font-size:34px}
- .hero h1{font-size:27px}
- .hero p{font-size:16px}
- .hero-animals span{font-size:48px}
- .section-title{font-size:24px}
- nav{gap:12px}
- nav a{font-size:13px}
- section{padding:32px 14px}
- .animal-band{gap:15px}
- .animal-band span{font-size:36px}
+nav a:hover {
+    color: #f27caa;
+}
+
+.hero {
+    text-align: center;
+    padding: 55px 20px;
+    background: #fff0dc;
+}
+
+.hero h1 {
+    font-size: 36px;
+    color: #ec8a9e;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+.hero-animals {
+    font-size: 65px;
+    margin-top: 25px;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 45px 20px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+    color: #8c75b7;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    border-radius: 22px;
+    padding: 28px 20px;
+    text-align: center;
+    box-shadow: 0 5px 18px #e9dfeb;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card .emoji {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #e58ca8;
+    margin-bottom: 12px;
+}
+
+.card p {
+    line-height: 1.5;
+    margin-bottom: 18px;
+}
+
+.btn {
+    display: inline-block;
+    border: none;
+    background: #f5a2bd;
+    color: white;
+    padding: 12px 23px;
+    border-radius: 25px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.btn:hover {
+    background: #e77fa5;
+}
+
+.parents {
+    background: #e9f4ff;
+    border-radius: 25px;
+    padding: 35px;
+    text-align: center;
+}
+
+.parents h2 {
+    color: #668fbd;
+    margin-bottom: 15px;
+}
+
+.advisor {
+    margin-top: 30px;
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.advisor textarea {
+    width: 100%;
+    min-height: 110px;
+    padding: 14px;
+    border: 2px solid #d9e8fa;
+    border-radius: 12px;
+    font-size: 16px;
+    margin: 15px 0;
+    resize: vertical;
+}
+
+footer {
+    background: #d9c8ed;
+    padding: 25px;
+    text-align: center;
+    margin-top: 40px;
+    color: #514568;
+}
+
+@media(max-width:600px) {
+    .logo { font-size: 32px; }
+    .hero h1 { font-size: 27px; }
+    nav { gap: 15px; }
 }
 </style>
 </head>
@@ -243,184 +195,127 @@ footer strong{
 <body>
 
 <header>
- <div class="logo">🌈 Развивайка</div>
- <div class="tagline">Мир, в котором интересно расти!</div>
+    <div class="logo">🌈 Развивайка</div>
+    <p>Большой мир маленьких открытий!</p>
 </header>
 
-<div class="rainbow"></div>
-
 <nav>
- <a href="#home">Главная</a>
- <a href="#ages">Возраст</a>
- <a href="#games">Игры</a>
- <a href="#advisor">ИИ-советник</a>
- <a href="#parents">Родителям</a>
+    <a href="#games">Игры</a>
+    <a href="#creativity">Творчество</a>
+    <a href="#learning">Обучение</a>
+    <a href="#parents">Родителям</a>
 </nav>
 
-<main>
-
-<!-- Главный экран -->
-<div class="hero" id="home">
- <h1>Привет, маленький исследователь! 🌟</h1>
- <p>
- Здесь тебя ждут весёлые игры,<br>
- интересные задания и большие открытия!
- </p>
-
- <div class="hero-animals">
-  <span>🐻</span>
-  <span>🐰</span>
-  <span>🦊</span>
-  <span>🐼</span>
-  <span>🐸</span>
- </div>
-
- <a href="#ages" class="btn">Начать приключение!</a>
-</div>
-
-<!-- Возраст -->
-<section id="ages">
- <h2 class="section-title">🎈 Выбери свой возраст</h2>
- <p class="section-subtitle">
- Для каждого возраста — интересные и полезные занятия.
- </p>
-
- <div class="cards ages">
-  <a href="#games" class="card">
-   <div class="emoji">🧸</div>
-   <h3>3–5 лет</h3>
-   <p>Цвета, формы, пазлы, память и первые цифры.</p>
-   <span class="btn">Играть</span>
-  </a>
-
-  <a href="#games" class="card">
-   <div class="emoji">🎨</div>
-   <h3>5–7 лет</h3>
-   <p>Буквы, счёт, логика и подготовка к школе.</p>
-   <span class="btn">Играть</span>
-  </a>
-
-  <a href="#games" class="card">
-   <div class="emoji">🚀</div>
-   <h3>7–10 лет</h3>
-   <p>Математика, головоломки и интересные задачи.</p>
-   <span class="btn">Играть</span>
-  </a>
- </div>
+<section class="hero">
+    <h1>Добро пожаловать в мир детства!</h1>
+    <p>
+        Здесь каждый день превращается в приключение.
+        <br>
+        Играем, фантазируем, учимся и открываем новое!
+    </p>
+    <div class="hero-animals">🐻 🐰 🦊 🐼 🐸</div>
 </section>
 
-<div class="animal-band">
- <span>🐱</span>
- <span>🐶</span>
- <span>🐻</span>
- <span>🦁</span>
- <span>🐼</span>
- <span>🐸</span>
-</div>
+<main class="container">
 
-<!-- Игры -->
 <section id="games">
- <h2 class="section-title">🎮 Мир развивающих игр</h2>
- <p class="section-subtitle">
- Учимся новому, играя каждый день!
- </p>
+    <h2 class="section-title">🧩 Развивающие игры</h2>
+    <div class="cards">
+        <div class="card">
+            <div class="emoji">🔢</div>
+            <h3>Весёлый счёт</h3>
+            <p>Учимся считать и решать простые задачки.</p>
+            <a class="btn" href="#">Играть</a>
+        </div>
 
- <div class="cards">
-  <div class="card">
-   <div class="emoji">🧩</div>
-   <h3>Пазлы</h3>
-   <p>Собирай картинки и тренируй мышление.</p>
-  </div>
+        <div class="card">
+            <div class="emoji">🧠</div>
+            <h3>Умные загадки</h3>
+            <p>Развиваем мышление, память и внимание.</p>
+            <a class="btn" href="#">Играть</a>
+        </div>
 
-  <div class="card">
-   <div class="emoji">🎨</div>
-   <h3>Раскраски</h3>
-   <p>Добавляй яркие цвета любимым героям.</p>
-  </div>
-
-  <div class="card">
-   <div class="emoji">🔢</div>
-   <h3>Учимся считать</h3>
-   <p>Знакомимся с цифрами и числами.</p>
-  </div>
-
-  <div class="card">
-   <div class="emoji">🧠</div>
-   <h3>Тренировка памяти</h3>
-   <p>Ищи пары и запоминай картинки.</p>
-  </div>
-
-  <div class="card">
-   <div class="emoji">🔵</div>
-   <h3>Цвета и формы</h3>
-   <p>Изучай окружающий мир.</p>
-  </div>
-
-  <div class="card">
-   <div class="emoji">🦊</div>
-   <h3>Найди лишнее</h3>
-   <p>Решай интересные логические задачки.</p>
-  </div>
- </div>
+        <div class="card">
+            <div class="emoji">🔤</div>
+            <h3>Мир букв</h3>
+            <p>Знакомимся с буквами и словами.</p>
+            <a class="btn" href="#">Играть</a>
+        </div>
+    </div>
 </section>
 
-<!-- ИИ -->
-<section id="advisor">
- <div class="advisor">
-  <div class="robot">🤖</div>
-  <h2>ИИ-советник для родителей</h2>
-  <p>
-   Иногда воспитание детей бывает непростым.
-   Расскажите о своей ситуации, и умный помощник
-   поможет разобраться в возможных причинах
-   поведения ребёнка и предложит варианты решения.
-  </p>
+<section id="creativity" style="margin-top:55px">
+    <h2 class="section-title">🎨 Творческая мастерская</h2>
+    <div class="cards">
+        <div class="card">
+            <div class="emoji">🖍️</div>
+            <h3>Рисуем вместе</h3>
+            <p>Создаём яркие рисунки и картины.</p>
+            <a class="btn" href="#">Открыть</a>
+        </div>
 
-  <a href="#contacts" class="btn btn-blue">
-   Скоро откроется
-  </a>
+        <div class="card">
+            <div class="emoji">✂️</div>
+            <h3>Поделки</h3>
+            <p>Интересные идеи для творчества своими руками.</p>
+            <a class="btn" href="#">Открыть</a>
+        </div>
 
-  <p style="font-size:12px">
-   ИИ не ставит диагнозы и не заменяет
-   консультацию детского психолога или врача.
-  </p>
- </div>
+        <div class="card">
+            <div class="emoji">🎵</div>
+            <h3>Музыка</h3>
+            <p>Песенки, ритмы и музыкальные открытия.</p>
+            <a class="btn" href="#">Открыть</a>
+        </div>
+    </div>
 </section>
 
-<!-- Родители -->
-<section id="parents" class="parents">
- <h2 class="section-title">❤️ Для родителей</h2>
- <p class="section-subtitle">
- Всё необходимое для развития счастливого ребёнка.
- </p>
+<section id="learning" style="margin-top:55px">
+    <h2 class="section-title">📚 Учимся играя</h2>
+    <div class="cards">
+        <div class="card">
+            <div class="emoji">🌍</div>
+            <h3>Окружающий мир</h3>
+            <p>Животные, природа, планета и космос.</p>
+            <a class="btn" href="#">Изучать</a>
+        </div>
 
- <div class="cards">
-  <div class="card">
-   <div class="emoji">📚</div>
-   <h3>Полезные материалы</h3>
-   <p>Задания, упражнения и занятия для детей.</p>
-  </div>
+        <div class="card">
+            <div class="emoji">🌱</div>
+            <h3>Маленький исследователь</h3>
+            <p>Узнаём, как устроен удивительный мир.</p>
+            <a class="btn" href="#">Изучать</a>
+        </div>
+    </div>
+</section>
 
-  <div class="card">
-   <div class="emoji">🖍️</div>
-   <h3>Раскраски и прописи</h3>
-   <p>Материалы для занятий дома и распечатки.</p>
-  </div>
+<section id="parents" style="margin-top:55px">
+    <div class="parents">
+        <h2>💗 Пространство для родителей</h2>
+        <p>
+            Полезные советы, идеи занятий и помощь
+            в вопросах воспитания и общения с детьми.
+        </p>
 
-  <div class="card">
-   <div class="emoji">👨‍👩‍👧</div>
-   <h3>Советы по воспитанию</h3>
-   <p>Идеи для общения и развития детей.</p>
-  </div>
- </div>
+        <div class="advisor">
+            <h2>🤖 ИИ-советник для родителей</h2>
+            <p>
+                Расскажите, что вас беспокоит.
+                Вместе попробуем разобраться в ситуации.
+            </p>
+
+            <textarea placeholder="Напишите, что вас беспокоит..."></textarea>
+            <button class="btn" onclick="alert('ИИ-советник скоро появится!')">
+                Получить совет
+            </button>
+        </div>
+    </div>
 </section>
 
 </main>
 
-<footer id="contacts">
- <strong>🌈 Развивайка</strong>
- <p>Растём, играем и познаём мир вместе!</p>
- <p>© 2026 Развивайка</p>
+<footer>
+    🌈 Развивайка — растём, играя и познавая мир! 💗
 </footer>
 
 </body>
