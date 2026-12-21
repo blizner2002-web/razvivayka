@@ -246,20 +246,44 @@ function makeQuestion() {
     answered = false;
 }
 
+
 function checkAnswer(value, button) {
     if (answered) return;
 
-    answered = true;
+    if (value === correctAnswer) {
+        answered = true;
+        stars++;
 
-    const buttons = document.querySelectorAll(".answer");
+        document.getElementById("stars").textContent = stars;
 
-    buttons.forEach(btn => {
-        btn.disabled = true;
+        const buttons = document.querySelectorAll(".answer");
 
-        if (Number(btn.textContent) === correctAnswer) {
-            btn.classList.add("correct");
-        }
-    });
+        buttons.forEach(btn => {
+            btn.disabled = true;
+
+            if (Number(btn.textContent) === correctAnswer) {
+                btn.classList.add("correct");
+            }
+        });
+
+        document.getElementById("message").textContent =
+            "🎉 Правильно! Молодец!";
+
+        document.getElementById("next").disabled = true;
+
+        setTimeout(() => {
+            nextQuestion();
+        }, 800);
+
+    } else {
+        button.classList.add("wrong");
+        button.disabled = true;
+
+        document.getElementById("message").textContent =
+            "😊 Попробуй ещё раз! Ты справишься!";
+    }
+}
+
 
     if (value === correctAnswer) {
         stars++;
